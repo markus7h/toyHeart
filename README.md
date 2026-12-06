@@ -57,7 +57,7 @@ Im Skript lassen sich `SCALE` (Maßstab, Standard 1/4) und `FIT` (Spiel der Stec
 
 ### Siehe auch
 
-- Ein weiteres Modell der Berlin-Heart-Pumpe auf Printables: [Model Berlin Heart Pump](https://www.printables.com/model/285075-model-berlin-heart-pump)
+- Das Modell der Berlin-Heart-Pumpe auf Printables: [Model Berlin Heart Pump](https://www.printables.com/model/285075-model-berlin-heart-pump)
 
 ### Hinweise
 
@@ -114,7 +114,7 @@ In the script you can change `SCALE` (default 1/4) and `FIT` (clearance of the p
 
 ### See also
 
-- Another model of the Berlin Heart pump on Printables: [Model Berlin Heart Pump](https://www.printables.com/model/285075-model-berlin-heart-pump)
+- Model of the Berlin Heart pump on Printables: [Model Berlin Heart Pump](https://www.printables.com/model/285075-model-berlin-heart-pump)
 
 ### Notes
 
