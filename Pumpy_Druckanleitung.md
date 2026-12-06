@@ -1,7 +1,7 @@
 # Pumpy-Miniatur: Druckanleitung
 
 Miniatur des Berlin Heart EXCOR Active („Pumpy“) für eine 35-cm-Puppe.
-Maßstab **1:4**, zusammengebaut ca. **82,5 × 49 × 95 mm** (B × T × H, mit Schlauchanschluss).
+Maßstab **1:4**, zusammengebaut ca. **82,5 × 49 × 98 mm** (B × T × H, mit Schlauchtülle).
 
 ![Vorschau](pumpy_1zu4_vorschau.png)
 
@@ -15,17 +15,17 @@ Alle Dateien beginnen mit `pumpy_1zu4_` (z. B. `pumpy_1zu4_gehaeuse_weiss.stl`).
 | `…boden_blau.stl` | Bodenplatte | Dunkelblau | 73 × 40,5 × 4 |
 | `…akku_links_blau.stl` | Akku links | Dunkelblau | 24 × 11 × 67,5 |
 | `…akku_rechts_blau.stl` | Akku rechts | Dunkelblau | 24 × 11 × 67,5 |
-| `…bedienfeld_blau.stl` | Bedienfeld mit Schlauchanschluss (Steckbuchse) und 2 Blindstopfen | Dunkelblau | 59 × 16,5 × 7 |
+| `…bedienfeld_blau.stl` | Bedienfeld mit Schlauchtülle und 2 Blindstopfen | Dunkelblau | 59 × 16,5 × 9,5 |
 
 Alternativ: `pumpy_1zu4.stl` als einteilige Version für den Druck in einer Farbe (danach bemalen).
 
 ## Druckeinstellungen
 
-- **Material:** PETG oder PLA
+- **Material:** PETG empfohlen (die Schlauchtülle bricht bei PLA eher ab), PLA geht auch
 - **Düse:** 0,4 mm
 - **Schichthöhe:** 0,12–0,16 mm (feine Details am Bedienfeld)
 - **Wände:** mind. 3 Perimeter
-- **Füllung:** 15–20 % (Gehäuse), 100 % (Bedienfeld, damit die Buchse stabil ist)
+- **Füllung:** 15–20 % (Gehäuse), 100 % (Bedienfeld, damit die Tülle stabil ist)
 - **Stützmaterial:** nicht nötig
 - **Akkus:** stehend drucken, wie sie geladen werden (67,5 mm hoch, schmal). Ggf. Brim verwenden, damit sie nicht umkippen.
 
@@ -39,15 +39,12 @@ Alternativ: `pumpy_1zu4.stl` als einteilige Version für den Druck in einer Farb
 
 ## Schlauch
 
-Zwei Silikonschläuche, ineinandergesteckt, ohne Tülle:
-
-- **Außen:** Silikonschlauch **ID 6 mm / AD 8 mm**
-- **Innen:** Silikonschlauch **ID 4 mm / AD 6 mm**, wird in den 6/8-Schlauch geschoben
-
-Den 6/8-Schlauch in die Steckbuchse oben auf dem Bedienfeld stecken (Ø 8 mm, 10 mm tief, geht durch Bedienfeld und Gehäuse). Er hält durch Klemmung. Sitzt er zu locker, mit einem Tropfen Silikonkleber sichern, ist er zu stramm, die Bohrung mit einem 8-mm-Bohrer von Hand nacharbeiten. Bedienfeld und Gehäuse so verkleben, dass die beiden Bohrungen genau übereinanderliegen.
+- Zwei ineinandergesteckte Silikonschläuche: **ID 4 mm / AD 6 mm** steckt in **ID 6 mm / AD 8 mm**.
+- Den Schlauch auf die Schlauchtülle (Ø 3 mm, 8 mm hoch) bis ans Gehäuse aufschieben.
+- Mit einem **Mini-Kabelbinder (2,5 mm breit)** in der Rille der Tülle fixieren.
 
 ## Hinweise
 
 - Das Modell ist nach Fotos und Handmaßen erstellt, nicht originalgetreu vermessen.
 - Die Teile wurden noch nicht probegedruckt. Bitte zuerst die Passung prüfen.
-- Anpassungen über das Skript `pumpy.py`: `SCALE` (Maßstab), `FIT` (Spiel), `TUBE_OD` und `SOCKET_DEPTH` (Schlauchbuchse).
+- Anpassungen (Maßstab, Spiel) über das Skript `pumpy.py`: `SCALE` bzw. `FIT`.

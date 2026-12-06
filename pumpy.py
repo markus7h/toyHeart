@@ -116,18 +116,13 @@ displays = (rounded_box(45, 105, 20, 70, LID_TOP + 1.5, 500, 4)
             + rounded_box(-120, -78, 28, 62, LID_TOP + 1.5, 500, 4))
 panel = panel - displays
 
-# Roter Anschluss: Steckbuchse ohne Tülle für ineinandergesteckte Silikonschläuche
-# 6/8 mm (außen) und 4/6 mm (innen). Der 8-mm-Schlauch wird stramm in die Bohrung
-# gesteckt; sie geht durch Kragen und Bedienfeld bis ins Gehäuse (Druck-mm).
-TUBE_OD = 8.0      # Außendurchmesser des äußeren Schlauchs
-SOCKET_DEPTH = 10  # Einstecktiefe ab Kragenoberkante
-COLLAR_D, COLLAR_H = 11, 2
+# Roter Anschluss: Schlauchtülle für Silikonschlauch ID 2 mm:
+# Ø3 mm, 7 mm lang, Kabelbinder-Rille (2,5 mm breit, Ø2,4)
+# Tülle direkt auf dem Gehäuse, 8 mm hoch; Schlauch stößt ans Gehäuse
 z = LID_TOP
-SOCKET_XY = (-52, 45)
-collar = cyl(*SOCKET_XY, z - 1, COLLAR_H * P + 1, COLLAR_D * P)
-socket_top = z + COLLAR_H * P
-socket = cyl(*SOCKET_XY, socket_top - SOCKET_DEPTH * P, SOCKET_DEPTH * P + 1, TUBE_OD * P)
-connectors = collar
+spigot = cyl(-52, 45, z - 1, 8 * P + 1, 3 * P)
+groove = cyl(-52, 45, z + 3 * P, 2.5 * P, 3 * P + 2) - cyl(-52, 45, z + 3 * P, 2.5 * P, 2.4 * P)
+connectors = spigot - groove
 
 
 def capped_port(x, y):
@@ -164,11 +159,11 @@ navy_parts = {
     "boden_blau": base,
     "akku_links_blau": batteries[0],
     "akku_rechts_blau": batteries[1],
-    "bedienfeld_blau": panel + connectors - socket,
+    "bedienfeld_blau": panel + connectors,
 }
 # Taschen mit Spiel, damit die blauen Teile nach dem Druck hineinpassen
 pockets = union([battery(x0, x1, FIT) for x0, x1 in BAT_X] + [panel_pocket, base])
-white = white_solid - pockets - socket
+white = white_solid - pockets
 white = union([c for c in white.decompose() if c.volume() > 1])  # Splitter aus Booleschen Ops entfernen
 navy = union(list(navy_parts.values()))
 
@@ -190,7 +185,7 @@ def export_on_plate(mesh, name):
     print(f"  {name}: {np.round(m.extents, 1)} mm")
 
 
-full = to_mesh(white_solid + navy - socket)  # einteilige Version ohne Fugen
+full = to_mesh(white_solid + navy)  # einteilige Version ohne Fugen
 w, n = to_mesh(white), to_mesh(navy)
 full.export(f"{OUT}.stl")
 print("Einzelteile:")
