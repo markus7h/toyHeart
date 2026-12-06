@@ -62,7 +62,6 @@ Im Skript lassen sich `SCALE` (Maßstab, Standard 1/4) und `FIT` (Spiel der Stec
 ### Hinweise
 
 - Das Modell wurde nach Fotos und Handmaßen erstellt und ist nicht originalgetreu vermessen.
-- Die Teile sind noch nicht probegedruckt. Bitte zuerst die Passung prüfen.
 - Das ist ein Spielzeug bzw. Anschauungsmodell, **kein Medizinprodukt**. Für kleine Kinder können Kleinteile ein Verschluckungsrisiko sein.
 - „Berlin Heart“, „EXCOR“ und „BABY born“ sind Marken ihrer jeweiligen Inhaber. Dieses Projekt steht in keiner Verbindung zu den Herstellern.
 
@@ -119,6 +118,5 @@ In the script you can change `SCALE` (default 1/4) and `FIT` (clearance of the p
 ### Notes
 
 - The model is based on photos and hand measurements, not on precise measurements of the original.
-- The parts have not been test-printed yet. Please check the fit first.
 - This is a toy / display model, **not a medical device**. Small parts may be a choking hazard for young children.
 - “Berlin Heart”, “EXCOR” and “BABY born” are trademarks of their respective owners. This project is not affiliated with the manufacturers.
